@@ -5,6 +5,9 @@ case $1 in
     "thomas-varano-resume.tex") 
         xelatex -output-directory=./output/programming $1
         ;;
+    "newgrad.tex") 
+        xelatex -output-directory=./output/programming $1
+        ;;
     "campres.tex") 
         xelatex -output-directory=./output/campgaw $1
         ;;
